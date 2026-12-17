@@ -1,0 +1,351 @@
+/* ==========================================
+   MOTION & PERSONALITY LAYER
+   ========================================== */
+
+/* Film grain — gives the flat digital look a little texture */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  pointer-events: none;
+  opacity: 0.038;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Reading progress */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--terracotta);
+  transform: scaleX(0);
+  transform-origin: left center;
+  z-index: 8000;
+  pointer-events: none;
+}
+
+/* ---------- Opening sequence ---------- */
+body.intro-active {
+  overflow: hidden;
+}
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: #0f2a23;
+  color: #f6f2ec;
+  transition: transform 1.05s cubic-bezier(0.76, 0, 0.24, 1), visibility 0s linear 1.05s;
+}
+.intro.is-done {
+  transform: translateY(-100%);
+  visibility: hidden;
+  pointer-events: none;
+}
+.intro-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: min(90vw, 520px);
+}
+.intro-mark {
+  width: 62px;
+  height: 62px;
+  color: #f6f2ec;
+  margin-bottom: 26px;
+  opacity: 0;
+  transform: scale(0.55) rotate(-16deg);
+  animation: introMark 800ms cubic-bezier(0.22, 1, 0.36, 1) 120ms forwards;
+}
+.intro-mark svg { width: 100%; height: 100%; }
+.intro-name {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(3.4rem, 12vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  opacity: 0;
+  translate: 0 34px;
+  animation: introUp 900ms cubic-bezier(0.22, 1, 0.36, 1) 260ms forwards;
+}
+.intro-sub {
+  margin-top: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: #bfcfc8;
+  opacity: 0;
+  translate: 0 20px;
+  animation: introUp 900ms cubic-bezier(0.22, 1, 0.36, 1) 420ms forwards;
+}
+.intro-rule {
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin: 34px 0 22px;
+  background: rgba(255, 255, 255, 0.14);
+}
+.intro-rule i {
+  display: block;
+  width: 0;
+  height: 1px;
+  background: var(--terracotta);
+  animation: introRule 900ms cubic-bezier(0.22, 1, 0.36, 1) 620ms forwards;
+}
+.intro-line {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.15rem, 4vw, 1.6rem);
+  color: #d7e2dc;
+  opacity: 0;
+  translate: 0 16px;
+  animation: introUp 900ms cubic-bezier(0.22, 1, 0.36, 1) 820ms forwards;
+}
+.intro-corner {
+  position: absolute;
+  bottom: 38px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8fa79d;
+  opacity: 0;
+  animation: introFade 800ms ease 1050ms forwards;
+}
+
+@keyframes introMark {
+  to { opacity: 1; transform: scale(1) rotate(0); }
+}
+@keyframes introUp {
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes introRule {
+  to { width: 100%; }
+}
+@keyframes introFade {
+  to { opacity: 1; }
+}
+
+/* ---------- Hero entrance ---------- */
+[data-hero] {
+  opacity: 0;
+  translate: 0 30px;
+  clip-path: inset(0 0 100% 0);
+  transition: opacity 900ms cubic-bezier(0.22, 1, 0.36, 1),
+              translate 900ms cubic-bezier(0.22, 1, 0.36, 1),
+              clip-path 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--hero-delay, 0ms);
+}
+body.is-ready [data-hero] {
+  opacity: 1;
+  translate: 0 0;
+  clip-path: inset(0 0 0 0);
+}
+.hero-image-frame {
+  border-radius: 28px 28px 104px 28px;
+  clip-path: inset(0 0 100% 0);
+  scale: 1.07;
+  transition: clip-path 1.15s cubic-bezier(0.22, 1, 0.36, 1) 180ms,
+              scale 1.4s cubic-bezier(0.22, 1, 0.36, 1) 180ms;
+}
+body.is-ready .hero-image-frame {
+  clip-path: inset(0 0 0 0);
+  scale: 1;
+}
+.hero-image-frame img {
+  transform: translateY(var(--parallax, 0px)) scale(1.09);
+  will-change: transform;
+  filter: saturate(0.78) sepia(0.1) contrast(0.98);
+}
+.hero-float-card {
+  opacity: 0;
+  translate: 0 24px;
+  transition: opacity 700ms ease, translate 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: 1000ms;
+}
+body.is-ready .hero-float-card {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Hand-drawn underline under the hero italic */
+.hero-title em {
+  position: relative;
+  white-space: nowrap;
+}
+.hero-title em::after {
+  content: "";
+  position: absolute;
+  left: -3%;
+  right: -3%;
+  bottom: -7px;
+  height: 12px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M3 8C38 2 78 10 118 5C148 1 178 9 197 4' stroke='%23C88A5B' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+  opacity: 0;
+  transform: scaleX(0.4);
+  transform-origin: left;
+  transition: opacity 700ms ease 1500ms, transform 800ms cubic-bezier(0.22, 1, 0.36, 1) 1500ms;
+}
+body.is-ready .hero-title em::after {
+  opacity: 0.85;
+  transform: scaleX(1);
+}
+
+/* ---------- Scroll reveal ---------- */
+[data-reveal] {
+  opacity: 0;
+  translate: 0 32px;
+  transition: opacity 850ms cubic-bezier(0.22, 1, 0.36, 1),
+              translate 850ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+[data-reveal].is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* ---------- Ticker ---------- */
+.marquee {
+  overflow: hidden;
+  background: var(--forest);
+  color: #dce8e2;
+  padding: 17px 0 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: 38px;
+  animation: marquee 38s linear infinite;
+  will-change: transform;
+}
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-track span {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 23px;
+  font-style: italic;
+  white-space: nowrap;
+  letter-spacing: 0.005em;
+}
+.marquee-track b {
+  color: var(--terracotta);
+  font-size: 13px;
+  font-weight: 400;
+}
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+/* ---------- Photo treatment ---------- */
+.experience-image-wrap {
+  border-radius: 28px 100px 28px 28px;
+}
+.experience-image-wrap img { filter: saturate(0.78) sepia(0.08) contrast(0.98); }
+.doctor-photo img { filter: saturate(0.55) sepia(0.1) contrast(0.98) brightness(0.98); }
+.doctor-card:hover .doctor-photo img { filter: saturate(0.8) sepia(0.04) contrast(1) brightness(1.02); }
+
+/* ---------- Small human details ---------- */
+.hand-note {
+  margin-top: 22px;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: 21px;
+  line-height: 1.5;
+  color: #3d514b;
+  max-width: 420px;
+}
+.hand-note span {
+  display: block;
+  margin-top: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.service-card { position: relative; }
+.service-card::before {
+  content: "";
+  position: absolute;
+  left: 28px;
+  right: 28px;
+  top: 0;
+  height: 2px;
+  background: var(--terracotta);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.service-card:hover::before { transform: scaleX(1); }
+
+.btn-primary { overflow: hidden; }
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.16), transparent);
+  transform: skewX(-20deg);
+  transition: left 700ms ease;
+  pointer-events: none;
+}
+.btn-primary:hover::after { left: 120%; }
+
+@keyframes floatSoft {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -8px; }
+}
+.experience-stat-card { animation: floatSoft 5.5s ease-in-out infinite; }
+.float-badge-icon svg { animation: floatSoft 3.6s ease-in-out infinite; }
+
+@media (max-width: 720px) {
+  .hero-image-frame { border-radius: 24px 24px 72px 24px; }
+  .experience-image-wrap { border-radius: 24px 72px 24px 24px; }
+  .marquee-track { gap: 24px; }
+  .marquee-track span { font-size: 19px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after { display: none; }
+  .intro { display: none !important; }
+  [data-hero], [data-reveal], .hero-image-frame, .hero-float-card {
+    opacity: 1 !important;
+    translate: none !important;
+    clip-path: none !important;
+    scale: 1 !important;
+    transition: none !important;
+  }
+  .hero-title em::after { opacity: 0.85; transform: none; transition: none; }
+  .marquee-track, .experience-stat-card, .float-badge-icon svg { animation: none !important; }
+}
+
+/* Anchor targets should land below the fixed header */
+section[id] {
+  scroll-margin-top: 96px;
+}
+@media (max-width: 720px) {
+  section[id] { scroll-margin-top: 76px; }
+}
+
+/* Real in-flow anchor for Back to top (the header itself is fixed) */
+.top-anchor {
+  display: block;
+  height: 0;
+  scroll-margin-top: 0;
+}

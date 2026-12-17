@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <linearGradient id="d3bg" x1="0" y1="0" x2="400" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1EAE1"/>
+      <stop offset="100%" stop-color="#E6DDD1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#d3bg)"/>
+  <circle cx="200" cy="210" r="145" fill="#FAF8F5" opacity="0.55"/>
+  <!-- Textured hair crown -->
+  <circle cx="200" cy="144" r="76" fill="#231B18"/>
+  <circle cx="144" cy="164" r="34" fill="#231B18"/>
+  <circle cx="256" cy="164" r="34" fill="#231B18"/>
+  <circle cx="200" cy="86" r="34" fill="#231B18"/>
+  <!-- Neck -->
+  <rect x="176" y="256" width="48" height="60" rx="18" fill="#8C583E"/>
+  <!-- Scrubs & Jacket -->
+  <path d="M74 480C78 364 124 316 176 310L200 356L224 310C276 316 322 364 326 480H74Z" fill="#2B594B"/>
+  <path d="M174 310L200 364L226 310H174Z" fill="#18382F"/>
+  <!-- Face -->
+  <path d="M144 186C144 142 169 112 200 112C231 112 256 142 256 186C256 232 232 268 200 268C168 268 144 232 144 186Z" fill="#9D6447"/>
+  <!-- Hairline -->
+  <path d="M144 176C148 134 172 110 200 110C228 110 252 134 256 176C244 146 224 134 200 134C176 134 156 146 144 176Z" fill="#231B18"/>
+  <!-- Eyes & brows -->
+  <path d="M166 175C172 171 180 171 186 174" stroke="#1E1613" stroke-width="3" stroke-linecap="round"/>
+  <path d="M214 174C220 171 228 171 234 175" stroke="#1E1613" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="176" cy="190" r="4.5" fill="#1A1310"/>
+  <circle cx="224" cy="190" r="4.5" fill="#1A1310"/>
+  <!-- Warm smile -->
+  <path d="M180 221C190 233 210 233 220 221" stroke="#5A2F22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M184 223C193 231 207 231 216 223H184Z" fill="#FAF8F5"/>
+  <!-- Gold hoop earrings -->
+  <circle cx="141" cy="206" r="6" stroke="#C88A5B" stroke-width="2.5"/>
+  <circle cx="259" cy="206" r="6" stroke="#C88A5B" stroke-width="2.5"/>
+  <!-- Badge -->
+  <rect x="234" y="392" width="46" height="24" rx="5" fill="#FAF8F5" opacity="0.9"/>
+  <rect x="242" y="400" width="30" height="3.5" rx="1.5" fill="#14362D"/>
+  <rect x="242" y="407" width="20" height="3" rx="1.5" fill="#C88A5B"/>
+</svg>

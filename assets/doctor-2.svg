@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <linearGradient id="d2bg" x1="0" y1="0" x2="400" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8EFEA"/>
+      <stop offset="100%" stop-color="#DDE6E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#d2bg)"/>
+  <circle cx="200" cy="210" r="145" fill="#FAF8F5" opacity="0.58"/>
+  <!-- Neck -->
+  <rect x="174" y="254" width="52" height="62" rx="18" fill="#DFB495"/>
+  <!-- Tailored Coat -->
+  <path d="M68 480C72 362 120 312 174 306L200 356L226 306C280 312 328 362 332 480H68Z" fill="#1E3A34"/>
+  <path d="M174 306L200 364L226 306H174Z" fill="#FAF8F5"/>
+  <path d="M162 308L186 386L200 364L174 306Z" fill="#2A5148"/>
+  <path d="M238 308L214 386L200 364L226 306Z" fill="#2A5148"/>
+  <!-- Face -->
+  <path d="M142 184C142 138 168 108 200 108C232 108 258 138 258 184C258 232 232 266 200 266C168 266 142 232 142 184Z" fill="#E8BF9E"/>
+  <!-- Hair -->
+  <path d="M138 176C136 122 164 90 202 90C240 90 264 120 262 172C252 142 232 126 200 126C168 126 148 144 138 176Z" fill="#22252A"/>
+  <!-- Minimalist architectural glasses -->
+  <rect x="156" y="176" width="36" height="24" rx="8" stroke="#2D3734" stroke-width="2.6"/>
+  <rect x="208" y="176" width="36" height="24" rx="8" stroke="#2D3734" stroke-width="2.6"/>
+  <line x1="192" y1="186" x2="208" y2="186" stroke="#2D3734" stroke-width="2.6"/>
+  <!-- Eyes & brows -->
+  <path d="M164 168C171 164 180 164 186 167" stroke="#22252A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M214 167C220 164 229 164 236 168" stroke="#22252A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="174" cy="188" r="4.2" fill="#1F1F22"/>
+  <circle cx="226" cy="188" r="4.2" fill="#1F1F22"/>
+  <!-- Smile -->
+  <path d="M182 222C191 231 209 231 218 222" stroke="#9C5A44" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M186 224C194 230 206 230 214 224H186Z" fill="#FAF8F5"/>
+  <!-- Badge -->
+  <rect x="236" y="392" width="46" height="24" rx="5" fill="#FAF8F5" opacity="0.9"/>
+  <rect x="244" y="400" width="30" height="3.5" rx="1.5" fill="#14362D"/>
+  <rect x="244" y="407" width="20" height="3" rx="1.5" fill="#C88A5B"/>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgWall" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F1EA"/>
+      <stop offset="55%" stop-color="#EFE7DC"/>
+      <stop offset="100%" stop-color="#E5DDD0"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="180" y1="40" x2="620" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="oak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CFA47B"/>
+      <stop offset="100%" stop-color="#B07F56"/>
+    </linearGradient>
+    <linearGradient id="chair" x1="250" y1="260" x2="520" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF8F4"/>
+      <stop offset="100%" stop-color="#E5DFD5"/>
+    </linearGradient>
+    <linearGradient id="sageLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E7060"/>
+      <stop offset="100%" stop-color="#1E463A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Room backdrop -->
+  <rect width="800" height="600" fill="url(#bgWall)"/>
+
+  <!-- Floor -->
+  <path d="M0 458H800V600H0V458Z" fill="#DFD5C6"/>
+  <path d="M0 458H800" stroke="#CFC3B1" stroke-width="2"/>
+
+  <!-- Architectural wood slat accent wall -->
+  <g opacity="0.45">
+    <rect x="48" y="76" width="12" height="382" rx="4" fill="#C79E78"/>
+    <rect x="72" y="76" width="12" height="382" rx="4" fill="#C79E78"/>
+    <rect x="96" y="76" width="12" height="382" rx="4" fill="#C79E78"/>
+    <rect x="120" y="76" width="12" height="382" rx="4" fill="#C79E78"/>
+    <rect x="144" y="76" width="12" height="382" rx="4" fill="#C79E78"/>
+  </g>
+
+  <!-- Arched sunlit window -->
+  <path d="M210 170C210 105.9 261.9 54 326 54H394C458.1 54 510 105.9 510 170V388H210V170Z" fill="#FCF9F2" stroke="#D7CDBE" stroke-width="4"/>
+  <!-- Window panes / sheer curtain lines -->
+  <line x1="360" y1="54" x2="360" y2="388" stroke="#E7DFD2" stroke-width="2.5"/>
+  <line x1="210" y1="230" x2="510" y2="230" stroke="#E7DFD2" stroke-width="2.5"/>
+  <!-- Warm sky hint -->
+  <path d="M222 170C222 112.6 268.6 66 326 66H350V220H222V170Z" fill="#EBF2EE" opacity="0.7"/>
+  <path d="M370 66H394C451.4 66 498 112.6 498 170V220H370V66Z" fill="#F4EDE2" opacity="0.8"/>
+
+  <!-- Diagonal sunlight beam -->
+  <polygon points="210,120 510,90 730,520 310,520" fill="url(#sunbeam)"/>
+
+  <!-- Minimalist Oak & Travertine Credenza -->
+  <rect x="520" y="318" width="218" height="140" rx="14" fill="url(#oak)"/>
+  <rect x="514" y="308" width="230" height="18" rx="6" fill="#F5EFE6" stroke="#DFD5C6" stroke-width="1.5"/>
+  <line x1="592" y1="326" x2="592" y2="458" stroke="#9B6E47" stroke-width="1.5" opacity="0.5"/>
+  <line x1="666" y1="326" x2="666" y2="458" stroke="#9B6E47" stroke-width="1.5" opacity="0.5"/>
+  <!-- Ceramic vase & diffuser -->
+  <rect x="556" y="256" width="38" height="52" rx="16" fill="#FAF8F4" stroke="#DDD4C7" stroke-width="1.5"/>
+  <path d="M575 256C575 232 588 214 600 202" stroke="#2D5A4B" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M575 256C570 230 562 215 552 206" stroke="#2D5A4B" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="598" cy="204" rx="12" ry="6" transform="rotate(-24 598 204)" fill="#4D806F"/>
+  <ellipse cx="552" cy="208" rx="11" ry="5" transform="rotate(28 552 208)" fill="#2E5F50"/>
+
+  <!-- Pendant warm brass lamp -->
+  <line x1="628" y1="0" x2="628" y2="112" stroke="#B6845A" stroke-width="2.5"/>
+  <path d="M594 148C594 125 609.2 112 628 112C646.8 112 662 125 662 148H594Z" fill="#C88A5B"/>
+  <ellipse cx="628" cy="148" rx="34" ry="5" fill="#F2C89B" opacity="0.65"/>
+
+  <!-- Indoor Olive / Fiddle Plant on Left -->
+  <path d="M88 378H156L146 458H98L88 378Z" fill="#E8E1D6" stroke="#D1C7B8" stroke-width="2"/>
+  <path d="M122 378C122 318 118 265 126 218" stroke="#5A4636" stroke-width="4" stroke-linecap="round"/>
+  <path d="M123 310C96 290 80 264 78 242" stroke="#5A4636" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M124 275C148 258 164 235 168 216" stroke="#5A4636" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="76" cy="236" rx="22" ry="12" transform="rotate(-35 76 236)" fill="url(#sageLeaf)"/>
+  <ellipse cx="102" cy="212" rx="24" ry="13" transform="rotate(-15 102 212)" fill="#2F6252"/>
+  <ellipse cx="132" cy="202" rx="26" ry="14" transform="rotate(14 132 202)" fill="url(#sageLeaf)"/>
+  <ellipse cx="166" cy="214" rx="22" ry="12" transform="rotate(30 166 214)" fill="#244E41"/>
+  <ellipse cx="152" cy="248" rx="20" ry="11" transform="rotate(18 152 248)" fill="#3F7463"/>
+  <ellipse cx="96" cy="272" rx="20" ry="11" transform="rotate(-24 96 272)" fill="#244E41"/>
+
+  <!-- Sleek Sculptural Dental Lounge Chair -->
+  <!-- Base & Pedestal -->
+  <ellipse cx="362" cy="482" rx="108" ry="18" fill="#C9BFB0" opacity="0.5"/>
+  <rect x="292" y="458" width="140" height="18" rx="9" fill="#DED6CA"/>
+  <path d="M332 414H392L404 462H320L332 414Z" fill="#14362D"/>
+  <!-- Chair Cushion / Lounge Seat -->
+  <path d="M236 286C236 266 254 252 276 256L334 268C350 272 362 284 366 300L380 356L486 370C506 373 518 390 514 409C510 426 494 436 476 434L336 416C312 413 292 396 284 372L236 286Z" fill="url(#chair)" stroke="#D4CCC0" stroke-width="2"/>
+  <!-- Sage Lumbar / Headrest Pillow -->
+  <rect x="242" y="242" width="60" height="28" rx="14" transform="rotate(14 242 242)" fill="#235345"/>
+  <!-- Armrest -->
+  <path d="M306 346H396C406 346 414 354 414 364C414 374 406 382 396 382H314" fill="#EFEAE1" stroke="#CFC6B8" stroke-width="2"/>
+
+  <!-- Overhead Articulated Dental Light Arm (minimalist) -->
+  <path d="M446 54V128C446 146 434 162 416 170L346 202" stroke="#14362D" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="446" cy="134" r="7" fill="#C88A5B"/>
+  <ellipse cx="332" cy="210" rx="28" ry="12" transform="rotate(-18 332 210)" fill="#FAF8F4" stroke="#14362D" stroke-width="3"/>
+  <ellipse cx="334" cy="214" rx="18" ry="6" transform="rotate(-18 334 214)" fill="#F9E5B4" opacity="0.85"/>
+
+  <!-- Framed Botanical Art on Wall -->
+  <rect x="576" y="138" width="108" height="136" rx="6" fill="#FAF8F4" stroke="#C8A98B" stroke-width="4"/>
+  <rect x="592" y="154" width="76" height="104" fill="#EEF2EE"/>
+  <circle cx="630" cy="196" r="24" fill="#C88A5B" opacity="0.22"/>
+  <path d="M630 236C630 205 628 186 640 170" stroke="#14362D" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="618" cy="198" rx="12" ry="6" transform="rotate(-30 618 198)" fill="#2D5A4B"/>
+  <ellipse cx="642" cy="186" rx="11" ry="6" transform="rotate(25 642 186)" fill="#2D5A4B"/>
+</svg>

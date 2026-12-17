@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <linearGradient id="d1bg" x1="0" y1="0" x2="400" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2ECE4"/>
+      <stop offset="100%" stop-color="#E4DCD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#d1bg)"/>
+  <circle cx="200" cy="210" r="145" fill="#FAF8F5" opacity="0.55"/>
+  <!-- Hair back -->
+  <path d="M126 196C126 122 158 84 200 84C242 84 274 122 274 196V296H126V196Z" fill="#3B2B23"/>
+  <!-- Neck -->
+  <rect x="176" y="258" width="48" height="58" rx="18" fill="#E3B596"/>
+  <!-- Clinical Coat / Scrubs -->
+  <path d="M74 480C78 364 124 316 176 310L200 356L224 310C276 316 322 364 326 480H74Z" fill="#14362D"/>
+  <!-- Inner collar & top -->
+  <path d="M174 310L200 364L226 310H174Z" fill="#FAF8F5"/>
+  <path d="M164 312L186 382L200 364L174 310Z" fill="#204D41"/>
+  <path d="M236 312L214 382L200 364L226 310Z" fill="#204D41"/>
+  <!-- Face -->
+  <path d="M144 186C144 142 169 112 200 112C231 112 256 142 256 186C256 232 232 268 200 268C168 268 144 232 144 186Z" fill="#EAC0A2"/>
+  <!-- Hair front waves -->
+  <path d="M142 184C144 134 170 104 204 104C236 104 256 130 258 176C244 146 218 134 186 138C164 141 150 158 142 184Z" fill="#3B2B23"/>
+  <!-- Eyes & brows -->
+  <path d="M166 176C172 172 180 172 186 175" stroke="#3B2B23" stroke-width="3" stroke-linecap="round"/>
+  <path d="M214 175C220 172 228 172 234 176" stroke="#3B2B23" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="176" cy="190" r="4.5" fill="#2A1F1A"/>
+  <circle cx="224" cy="190" r="4.5" fill="#2A1F1A"/>
+  <!-- Warm smile -->
+  <path d="M182 222C191 232 209 232 218 222" stroke="#9C5742" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M186 224C194 231 206 231 214 224H186Z" fill="#FAF8F5"/>
+  <!-- Subtle name badge -->
+  <rect x="234" y="392" width="46" height="24" rx="5" fill="#FAF8F5" opacity="0.9"/>
+  <rect x="242" y="400" width="30" height="3.5" rx="1.5" fill="#14362D"/>
+  <rect x="242" y="407" width="20" height="3" rx="1.5" fill="#C88A5B"/>
+</svg>

@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solis Dental Studio — Gentle, Modern Dentistry in San Francisco</title>
+  <meta name="description" content="Thoughtful preventive, cosmetic, and restorative dentistry in San Francisco. Unhurried visits, 3D digital diagnostics, sensory comfort amenities, and transparent pricing.">
+  <meta property="og:title" content="Solis Dental Studio — Gentle, Modern Dentistry">
+  <meta property="og:description" content="Experience calm, unhurried dental care designed around your comfort. Accepting new patients and most PPO insurance plans.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#14362D">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./motion.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <span id="top" class="top-anchor" aria-hidden="true"></span>
+
+  <!-- Opening sequence -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-inner">
+      <span class="intro-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36" fill="none">
+          <path d="M12.7 10.2C10.1 10.2 8 12.4 8 15.3C8 18.8 10 21.7 11.1 25.9C11.4 27.2 12.9 27.7 13.8 26.8C15 25.5 16 22.8 18 22.8C20 22.8 21 25.5 22.2 26.8C23.1 27.7 24.6 27.2 24.9 25.9C26 21.7 28 18.8 28 15.3C28 12.4 25.9 10.2 23.3 10.2C21.5 10.2 19.9 11.1 18 12C16.1 11.1 14.5 10.2 12.7 10.2Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24.4" cy="13.8" r="1.4" fill="#C88A5B" stroke="none"/>
+        </svg>
+      </span>
+      <span class="intro-name">Solis</span>
+      <span class="intro-sub">Dental Studio</span>
+      <span class="intro-rule"><i></i></span>
+      <span class="intro-line">A little calmer, every time.</span>
+    </div>
+    <span class="intro-corner">San Francisco &middot; est. 2014</span>
+  </div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Solis Dental Studio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="10" fill="#14362D"/>
+            <path d="M12.7 10.2C10.1 10.2 8 12.4 8 15.3C8 18.8 10 21.7 11.1 25.9C11.4 27.2 12.9 27.7 13.8 26.8C15 25.5 16 22.8 18 22.8C20 22.8 21 25.5 22.2 26.8C23.1 27.7 24.6 27.2 24.9 25.9C26 21.7 28 18.8 28 15.3C28 12.4 25.9 10.2 23.3 10.2C21.5 10.2 19.9 11.1 18 12C16.1 11.1 14.5 10.2 12.7 10.2Z" stroke="#FAF8F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="24.4" cy="13.8" r="1.4" fill="#C88A5B"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Solis</span>
+          <span class="brand-sub">Dental Studio</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#team">Clinicians</a>
+        <a href="#insurance">Insurance</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+14158904210" class="header-phone">(415) 890-4210</a>
+        <a href="#book" class="btn btn-primary btn-sm" data-book-trigger>Book a Visit</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+          <a href="#services">Services &amp; Treatments</a>
+          <a href="#experience">The Solis Experience</a>
+          <a href="#team">Meet Our Clinicians</a>
+          <a href="#insurance">Insurance &amp; Care Plan</a>
+          <a href="#reviews">Patient Stories</a>
+          <a href="#faq">Common Questions</a>
+        </nav>
+        <div class="mobile-drawer-footer">
+          <div class="mobile-meta">
+            <span>480 Sutter St, Suite 310 • San Francisco</span>
+            <span>Mon–Fri 8am–6pm • Sat 9am–3pm</span>
+          </div>
+          <div class="mobile-cta-group">
+            <a href="#book" class="btn btn-primary btn-full" data-book-trigger>Book Your Visit</a>
+            <a href="tel:+14158904210" class="btn btn-secondary btn-full">Call (415) 890-4210</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Union Square, San Francisco • A few openings this week
+          </div>
+
+          <h1 class="hero-title">
+            A dental visit that feels like a <em>deep breath.</em>
+          </h1>
+
+          <p class="hero-lead">
+            Slow down. Ask every question. Leave knowing exactly what&rsquo;s going on in your mouth and what it will cost. Thoughtful care, no rush, no surprises &mdash; that&rsquo;s the whole idea here.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#book" class="btn btn-primary btn-lg" data-book-trigger>
+              Book Your Visit
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#services" class="btn btn-secondary btn-lg">Explore Treatments</a>
+          </div>
+
+          <div class="trust-strip" aria-label="Clinic highlights">
+            <div class="trust-item">
+              <strong class="trust-value">4.9 ★</strong>
+              <span class="trust-label">from 640+ real visits</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong class="trust-value">This Week</strong>
+              <span class="trust-label">new patient openings</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <strong class="trust-value">Most PPOs</strong>
+              <span class="trust-label">we file the claims, you don&rsquo;t</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img
+              src="./assets/hero-clinic.jpg"
+              alt="Sunlit modern dental treatment suite at Solis Dental Studio with warm oak cabinetry and calm architectural design"
+              width="1200"
+              height="900"
+              loading="eager"
+            >
+          </div>
+          <a href="#book" class="hero-float-card" data-prefill-time="Morning (8:00 AM – 12:00 PM)" data-prefill-service="Comprehensive Exam &amp; Gentle Hygiene">
+            <span class="float-badge-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="17" rx="3" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8 2V5M16 2V5M3 9H21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="15.5" cy="14.5" r="2" fill="#C88A5B"/>
+              </svg>
+            </span>
+            <span class="float-card-copy">
+              <span class="float-card-kicker">Next Opening</span>
+              <strong class="float-card-title">Tomorrow • 10:30 AM</strong>
+            </span>
+            <span class="float-card-action">Reserve →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Ticker -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Gentle visits</span><b>&#10033;</b><span>Honest pricing</span><b>&#10033;</b><span>No judgement</span><b>&#10033;</b><span>Real conversations</span><b>&#10033;</b>
+        <span>Gentle visits</span><b>&#10033;</b><span>Honest pricing</span><b>&#10033;</b><span>No judgement</span><b>&#10033;</b><span>Real conversations</span><b>&#10033;</b>
+      </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="section section-surface" id="services">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <span class="section-kicker">Comprehensive Care</span>
+            <h2 class="section-title">Everything your smile needs, in one calm place.</h2>
+          </div>
+          <p class="section-subtitle">
+            From a simple clean to ceramics and aligners, we talk it through before we touch anything. No jargon, no pressure, no okay-that&rsquo;s-fine nodding.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter dental treatments">
+          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">All Care</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="preventive">Preventive</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="cosmetic">Cosmetic</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="aligners">Invisalign</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="restorative">Restorative</button>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <article class="service-card" data-category="preventive">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3L14.3 8.2L20 9L15.8 13L16.9 18.7L12 15.9L7.1 18.7L8.2 13L4 9L9.7 8.2L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="service-meta">60 min • Most PPOs 100%</span>
+            </div>
+            <h3>Comprehensive Exam &amp; Gentle Hygiene</h3>
+            <p>Warm-water ultrasonic biofilm therapy, low-radiation digital X-rays, and an unhurried gum health check.</p>
+            <button type="button" class="service-link" data-prefill-service="Comprehensive Exam &amp; Gentle Hygiene">
+              Request this visit <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card" data-category="cosmetic">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M7 14C7 16.8 9.2 19 12 19C14.8 19 17 16.8 17 14M12 4V7M5.5 6.5L7.6 8.6M18.5 6.5L16.4 8.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="service-meta">75 min • In-Studio</span>
+            </div>
+            <h3>Enamel-Safe Whitening</h3>
+            <p>Desensitizing mineral pre-treatment paired with clinically calibrated light whitening for up to 6 shades brighter results.</p>
+            <button type="button" class="service-link" data-prefill-service="Enamel-Safe Whitening">
+              Request this visit <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card" data-category="cosmetic">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="5" width="16" height="14" rx="4" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M9 12H15M12 9V15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="service-meta">2 Visits • Custom Lab</span>
+            </div>
+            <h3>Minimal-Prep Porcelain Veneers</h3>
+            <p>Hand-layered ceramics and conservative edge bonding tailored to your facial proportions, never cookie-cutter bright.</p>
+            <button type="button" class="service-link" data-prefill-service="Minimal-Prep Porcelain Veneers">
+              Request this visit <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card" data-category="aligners">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 11C6.5 7 9.5 6 12 6C14.5 6 17.5 7 20 11C17.5 15 14.5 16 12 16C9.5 16 6.5 15 4 11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                  <circle cx="12" cy="11" r="2.2" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+              </span>
+              <span class="service-meta">Free 3D Preview</span>
+            </div>
+            <h3>Invisalign&reg; Clear Aligners</h3>
+            <p>Zero-putty 3D digital scan with an instant outcome simulation and remote check-ins that fit busy workweeks.</p>
+            <button type="button" class="service-link" data-prefill-service="Invisalign&reg; Clear Aligners">
+              Request this visit <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card" data-category="restorative">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3L19 7V13C19 17.2 16 20.3 12 21.5C8 20.3 5 17.2 5 13V7L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                  <path d="M9.5 12.2L11.2 14L14.8 10.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="service-meta">3D-Guided Precision</span>
+            </div>
+            <h3>Biocompatible Implants &amp; Crowns</h3>
+            <p>Metal-free zirconia restorations and computer-guided implants engineered for lifelong comfort and natural bite strength.</p>
+            <button type="button" class="service-link" data-prefill-service="Biocompatible Implants &amp; Crowns">
+              Request this visit <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card" data-category="preventive restorative">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M12 7.5V12.2L15 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="service-meta">Reserved Daily Slots</span>
+            </div>
+            <h3>Same-Day Emergency Relief</h3>
+            <p>Sudden toothache, chipped enamel, or a loose crown? We hold dedicated morning and afternoon windows every day.</p>
+            <button type="button" class="service-link" data-prefill-service="Same-Day Emergency Relief">
+              Request this visit <span aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container experience-grid">
+        <div class="experience-media">
+          <div class="experience-image-wrap">
+            <img
+              src="./assets/care-experience.jpg"
+              alt="Dentist reviewing a 3D digital smile scan on a tablet with a smiling patient in a bright studio lounge"
+              width="1000"
+              height="750"
+              loading="eager"
+            >
+          </div>
+          <div class="experience-stat-card">
+            <span class="stat-big">98%</span>
+            <span class="stat-desc">of anxious first-time visitors report feeling relaxed by the end of their visit</span>
+          </div>
+        </div>
+
+        <div class="experience-content">
+          <span class="section-kicker">The Solis Difference</span>
+          <h2 class="section-title">Built for people who used to dread the dentist.</h2>
+          <p class="section-subtitle">
+            We replaced rushed waiting rooms and confusing jargon with transparent conversations, quiet technology, and hospitality at every step.
+          </p>
+
+          <div class="pillar-list">
+            <div class="pillar-item">
+              <div class="pillar-num">01</div>
+              <div>
+                <h3>One Patient, Full Attention</h3>
+                <p>We never double-book our doctors. Your 60-minute appointment starts on time and leaves plenty of room for questions.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-num">02</div>
+              <div>
+                <h3>Curated Comfort Menu</h3>
+                <p>Choose noise-canceling Bose headphones, weighted organic blankets, ceiling cinema, warm eucalyptus towels, or gentle nitrous sedation.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-num">03</div>
+              <div>
+                <h3>See What We See in 3D</h3>
+                <p>High-definition intraoral scans replace gag-inducing putty molds and let you inspect every tooth alongside your doctor.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-num">04</div>
+              <div>
+                <h3>Clear Pricing Before Anything Starts</h3>
+                <p>You receive a plain-English treatment roadmap and verified insurance estimate before you ever decide on next steps.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinicians Section -->
+    <section class="section section-sand" id="team">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <span class="section-kicker">Our Clinical Team</span>
+          <h2 class="section-title">Specialists who listen first.</h2>
+          <p class="section-subtitle">
+            Board-certified clinicians trained at leading dental institutions, united by conservative care and genuine warmth.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="doctor-card">
+            <div class="doctor-photo">
+              <img
+                src="./assets/doctor-1.jpg"
+                alt="Portrait of Dr. Elena Vance, DDS, Founder and Lead Cosmetic Dentist"
+                width="800"
+                height="960"
+                loading="eager"
+              >
+            </div>
+            <div class="doctor-info">
+              <span class="doctor-role">Founder &amp; Lead Cosmetic Dentist</span>
+              <h3>Dr. Elena Vance, DDS</h3>
+              <p class="doctor-edu">UCSF School of Dentistry • 12 years in practice</p>
+              <p class="doctor-bio">Known for conservative biomimetic dentistry and calming anxious patients through clear, gentle communication.</p>
+            </div>
+          </article>
+
+          <article class="doctor-card">
+            <div class="doctor-photo">
+              <img
+                src="./assets/doctor-2.jpg"
+                alt="Portrait of Dr. Marcus Chen, DMD, Implant and Restorative Specialist"
+                width="800"
+                height="960"
+                loading="eager"
+              >
+            </div>
+            <div class="doctor-info">
+              <span class="doctor-role">Implant &amp; Restorative Lead</span>
+              <h3>Dr. Marcus Chen, DMD</h3>
+              <p class="doctor-edu">Harvard School of Dental Medicine • 14 years in practice</p>
+              <p class="doctor-bio">Specializes in 3D-guided dental implants, TMJ harmony, and durable metal-free ceramic restorations.</p>
+            </div>
+          </article>
+
+          <article class="doctor-card">
+            <div class="doctor-photo">
+              <img
+                src="./assets/doctor-3.jpg"
+                alt="Portrait of Dr. Maya Brooks, DDS, MS, Orthodontist"
+                width="800"
+                height="960"
+                loading="eager"
+              >
+            </div>
+            <div class="doctor-info">
+              <span class="doctor-role">Orthodontist &amp; Aligner Specialist</span>
+              <h3>Dr. Maya Brooks, DDS, MS</h3>
+              <p class="doctor-edu">Columbia University • 10 years in practice</p>
+              <p class="doctor-bio">Diamond-tier clear aligner clinician blending bite balance with subtle, natural-looking smile alignment.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Insurance & Care Plan Section -->
+    <section class="section" id="insurance">
+      <div class="container insurance-grid">
+        <div class="insurance-box">
+          <span class="section-kicker">Insurance &amp; Billing</span>
+          <h2 class="section-title">No surprise bills. Check your coverage.</h2>
+          <p class="section-subtitle">
+            We submit claims directly to all major PPO dental insurers and verify your exact benefits prior to your visit. Select your carrier to see typical coverage:
+          </p>
+
+          <div class="insurer-pills" role="group" aria-label="Select insurance provider">
+            <button type="button" class="insurer-pill is-selected" data-insurer="Delta Dental PPO" data-note="In-network Premiere &amp; PPO • Preventive exams, cleanings, and X-rays are typically covered at 100%.">Delta Dental</button>
+            <button type="button" class="insurer-pill" data-insurer="Cigna DPPO" data-note="Direct electronic billing • Most Cigna DPPO plans cover preventive care at 100% and basic restorative at 80%.">Cigna</button>
+            <button type="button" class="insurer-pill" data-insurer="Aetna PPO" data-note="Direct billing supported • Preventive care typically covered at 100% with zero out-of-pocket co-pay.">Aetna</button>
+            <button type="button" class="insurer-pill" data-insurer="MetLife PDP Plus" data-note="Direct billing supported • Routine exams and cleanings twice yearly typically covered at 90–100%.">MetLife</button>
+            <button type="button" class="insurer-pill" data-insurer="BlueCross BlueShield" data-note="Direct PPO claims • Preventive visits covered up to 100%; we verify annual remaining maximums for you.">BlueCross</button>
+            <button type="button" class="insurer-pill" data-insurer="Guardian PPO" data-note="Direct billing supported • Covers preventive visits and includes orthodontic allowances on eligible plans.">Guardian</button>
+            <button type="button" class="insurer-pill" data-insurer="UnitedHealthcare" data-note="Direct PPO claims • Preventive hygiene covered at 100% on most employer-sponsored PPO tiers.">UnitedHealthcare</button>
+            <button type="button" class="insurer-pill" data-insurer="FSA / HSA Cards" data-note="All major HSA and FSA debit cards accepted for exams, whitening, aligners, and restorative care.">HSA / FSA</button>
+          </div>
+
+          <div class="insurer-status" id="insurer-status" aria-live="polite">
+            <div class="insurer-status-badge">Verified Carrier</div>
+            <strong id="insurer-name">Delta Dental PPO</strong>
+            <p id="insurer-note">In-network Premiere &amp; PPO • Preventive exams, cleanings, and X-rays are typically covered at 100%.</p>
+          </div>
+        </div>
+
+        <aside class="membership-card" aria-label="Solis Care Membership">
+          <div class="membership-top">
+            <span class="membership-badge">No Insurance? Covered.</span>
+            <h3>Solis Care Membership</h3>
+            <p class="membership-price">
+              <strong>$39</strong><span>/month</span>
+            </p>
+            <p class="membership-caption">Billed monthly or $420/year. Cancel anytime with zero hidden fees.</p>
+          </div>
+
+          <ul class="membership-list">
+            <li>2 routine gentle cleanings &amp; comprehensive exams per year</li>
+            <li>All routine digital X-rays &amp; 3D wellness scans included</li>
+            <li>1 urgent same-day emergency exam + X-ray per year</li>
+            <li>15% off all cosmetic, Invisalign&reg;, and restorative treatments</li>
+            <li>No waiting periods, deductibles, or annual maximums</li>
+          </ul>
+
+          <a href="#book" class="btn btn-light btn-full" data-prefill-service="Membership Enrollment + First Visit">
+            Join with First Visit →
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Patient Stories -->
+    <section class="section section-surface" id="reviews">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <span class="section-kicker">Patient Stories</span>
+            <h2 class="section-title">Words from our studio guests.</h2>
+          </div>
+          <div class="rating-summary">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <span>4.9 average across 640+ verified Google &amp; Yelp reviews</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              “I avoided dentists for six years because of past anxiety. Dr. Vance walked me through every scan on screen, gave me noise-canceling headphones, and the cleaning didn't hurt once.”
+            </blockquote>
+            <footer class="review-author">
+              <div class="author-avatar" aria-hidden="true">SR</div>
+              <div>
+                <strong>Sofia Ramirez</strong>
+                <span>First Visit &amp; Hygiene</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              “Having zero putty molds for Invisalign was amazing. I saw my 3D smile simulation on day one, and my total cost after Delta Dental was exact down to the dollar.”
+            </blockquote>
+            <footer class="review-author">
+              <div class="author-avatar" aria-hidden="true">DK</div>
+              <div>
+                <strong>Daniel Kim</strong>
+                <span>Invisalign&reg; Clear Aligners</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              “The space feels like a calm boutique hotel, not a medical office. Dr. Chen replaced an old chipped crown in one seamless visit and matched the shade effortlessly.”
+            </blockquote>
+            <footer class="review-author">
+              <div class="author-avatar" aria-hidden="true">AL</div>
+              <div>
+                <strong>Amara Lawson</strong>
+                <span>Ceramic Restoration</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Location Section -->
+    <section class="section" id="book">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <span class="section-kicker">Visit Us</span>
+          <h2 class="section-title">Book your visit in under a minute.</h2>
+          <p class="section-subtitle">
+            Pick your preferred day and time window. Our care coordinator confirms exact openings and verifies your insurance benefits before you arrive.
+          </p>
+
+          <div class="clinic-details-card">
+            <div class="clinic-detail-row">
+              <span class="detail-label">Studio Address</span>
+              <strong>480 Sutter Street, Suite 310</strong>
+              <span>Union Square, San Francisco, CA 94108</span>
+            </div>
+            <div class="clinic-detail-row">
+              <span class="detail-label">Hours</span>
+              <strong>Mon – Fri: 8:00 AM – 6:00 PM</strong>
+              <span>Saturday: 9:00 AM – 3:00 PM • Sun Closed</span>
+            </div>
+            <div class="clinic-detail-row">
+              <span class="detail-label">Direct Concierge</span>
+              <strong><a href="tel:+14158904210">(415) 890-4210</a></strong>
+              <span><a href="mailto:care@solisdental.example">care@solisdental.example</a></span>
+            </div>
+          </div>
+
+          <div class="transit-note">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 21C16 17 19 13.4 19 9.5C19 5.6 15.9 2.5 12 2.5C8.1 2.5 5 5.6 5 9.5C5 13.4 8 17 12 21Z" stroke="currentColor" stroke-width="1.7"/>
+              <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.7"/>
+            </svg>
+            <span>2-minute walk from Powell St BART • Validated parking at Sutter-Stockton Garage</span>
+          </div>
+        </div>
+
+
+          <p class="hand-note">Nothing to print, no phone tag. Pick a time and we&rsquo;ll take it from there. <span>&mdash; the front desk</span></p>
+
+        <div class="booking-form-card" id="booking-card">
+          <form id="booking-form" novalidate>
+            <div class="form-header">
+              <h3>Request an Appointment</h3>
+              <p>No payment required today.</p>
+            </div>
+
+            <div class="patient-toggle" role="radiogroup" aria-label="Patient status">
+              <label class="toggle-option">
+                <input type="radio" name="patientType" value="New Patient" checked>
+                <span>New Patient</span>
+              </label>
+              <label class="toggle-option">
+                <input type="radio" name="patientType" value="Returning Patient">
+                <span>Returning Patient</span>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="booking-service">Treatment Interest</label>
+                <select id="booking-service" name="service" required>
+                  <option value="Comprehensive Exam &amp; Gentle Hygiene">Comprehensive Exam &amp; Gentle Hygiene</option>
+                  <option value="Enamel-Safe Whitening">Enamel-Safe Whitening</option>
+                  <option value="Minimal-Prep Porcelain Veneers">Minimal-Prep Porcelain Veneers</option>
+                  <option value="Invisalign&reg; Clear Aligners">Invisalign&reg; Clear Aligners</option>
+                  <option value="Biocompatible Implants &amp; Crowns">Biocompatible Implants &amp; Crowns</option>
+                  <option value="Same-Day Emergency Relief">Same-Day Emergency Relief</option>
+                  <option value="Membership Enrollment + First Visit">Membership Enrollment + First Visit</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row form-row-2">
+              <div class="form-field">
+                <label for="booking-date">Preferred Date</label>
+                <input type="date" id="booking-date" name="date" required>
+                <span class="field-error" id="error-date" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="booking-time">Preferred Window</label>
+                <select id="booking-time" name="timeWindow" required>
+                  <option value="Morning (8:00 AM – 12:00 PM)">Morning (8:00 AM – 12:00 PM)</option>
+                  <option value="Midday (12:00 PM – 3:00 PM)">Midday (12:00 PM – 3:00 PM)</option>
+                  <option value="Late Day (3:00 PM – 6:00 PM)">Late Day (3:00 PM – 6:00 PM)</option>
+                  <option value="Saturday (9:00 AM – 3:00 PM)">Saturday (9:00 AM – 3:00 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row form-row-2">
+              <div class="form-field">
+                <label for="booking-name">Full Name</label>
+                <input type="text" id="booking-name" name="fullName" placeholder="Jordan Taylor" autocomplete="name" required>
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="booking-phone">Phone Number</label>
+                <input type="tel" id="booking-phone" name="phone" placeholder="(415) 555-0192" autocomplete="tel" required>
+                <span class="field-error" id="error-phone" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="booking-email">Email Address</label>
+                <input type="email" id="booking-email" name="email" placeholder="jordan@example.com" autocomplete="email" required>
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="booking-notes">Comfort Preferences or Insurance Carrier <span class="optional">(optional)</span></label>
+                <textarea id="booking-notes" name="notes" rows="2" placeholder="e.g., Delta Dental PPO, prefer quiet room or headphones"></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-full">Request Appointment</button>
+            <p class="form-disclaimer">Interactive portfolio preview — no personal data is transmitted externally.</p>
+          </form>
+
+          <div class="booking-success" id="booking-success" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="success-ref" id="success-ref">Reference #SOL-4821</span>
+            <h3>Your visit request is ready.</h3>
+            <p>Thank you, <strong id="success-name">Guest</strong>. In a live clinic deployment, our concierge team would confirm your exact slot via email and SMS within 2 business hours.</p>
+            <dl class="success-summary" id="success-summary"></dl>
+            <button type="button" class="btn btn-secondary btn-full" id="booking-reset">Request Another Time</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-surface" id="faq">
+      <div class="container faq-container">
+        <div class="section-header section-header-center">
+          <span class="section-kicker">Questions &amp; Answers</span>
+          <h2 class="section-title">Everything to know before you visit.</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What happens during my first appointment?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" hidden>
+              <div class="faq-panel-inner">
+                <p>Plan for 60 calm, unhurried minutes. We start with a quick comfort menu check-in, take ultra-low-dose digital X-rays and a 3D iTero scan, perform a thorough gum and tooth exam, and complete a gentle warm-water cleaning unless a deeper gum therapy is needed first.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>I have dental anxiety or sensitive teeth—how do you help?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" hidden>
+              <div class="faq-panel-inner">
+                <p>You are always in control. We use heated water during ultrasonic cleanings, apply topical numbing gel before any local anesthetic, provide noise-canceling headphones and weighted blankets, and pause immediately whenever you raise a hand. Mild nitrous oxide is also available upon request.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do I need dental insurance to become a patient?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" hidden>
+              <div class="faq-panel-inner">
+                <p>Not at all. While we work with all major PPO insurance plans and file claims on your behalf, many patients choose our $39/month Solis Care Membership, which covers all routine exams, cleanings, and X-rays plus 15% savings on any additional care.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How quickly can I be seen for a dental emergency?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" hidden>
+              <div class="faq-panel-inner">
+                <p>We reserve dedicated emergency openings every morning and afternoon. Call us at (415) 890-4210 or select "Same-Day Emergency Relief" in the booking form and we will prioritize getting you comfortable the same day.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-light">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <rect width="36" height="36" rx="10" fill="#1E4B3E"/>
+              <path d="M12.7 10.2C10.1 10.2 8 12.4 8 15.3C8 18.8 10 21.7 11.1 25.9C11.4 27.2 12.9 27.7 13.8 26.8C15 25.5 16 22.8 18 22.8C20 22.8 21 25.5 22.2 26.8C23.1 27.7 24.6 27.2 24.9 25.9C26 21.7 28 18.8 28 15.3C28 12.4 25.9 10.2 23.3 10.2C21.5 10.2 19.9 11.1 18 12C16.1 11.1 14.5 10.2 12.7 10.2Z" stroke="#FAF8F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="24.4" cy="13.8" r="1.4" fill="#C88A5B"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Solis</span>
+            <span class="brand-sub">Dental Studio</span>
+          </span>
+        </a>
+        <p class="footer-tagline">
+          Calm, evidence-based preventive, cosmetic, and restorative dentistry in the heart of San Francisco.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#services">Treatments</a></li>
+          <li><a href="#experience">Patient Experience</a></li>
+          <li><a href="#team">Our Clinicians</a></li>
+          <li><a href="#insurance">Insurance &amp; Membership</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Popular Care</h4>
+        <ul>
+          <li><a href="#book" data-prefill-service="Comprehensive Exam &amp; Gentle Hygiene">Exam &amp; Hygiene</a></li>
+          <li><a href="#book" data-prefill-service="Invisalign&reg; Clear Aligners">Invisalign&reg; Aligners</a></li>
+          <li><a href="#book" data-prefill-service="Enamel-Safe Whitening">Enamel-Safe Whitening</a></li>
+          <li><a href="#book" data-prefill-service="Biocompatible Implants &amp; Crowns">Implants &amp; Crowns</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <ul>
+          <li>480 Sutter St, Suite 310</li>
+          <li>San Francisco, CA 94108</li>
+          <li><a href="tel:+14158904210">(415) 890-4210</a></li>
+          <li><a href="mailto:care@solisdental.example">care@solisdental.example</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; <span id="current-year">2026</span> Solis Dental Studio. Portfolio concept &amp; responsive web showcase.</span>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+  <script src="./motion.js"></script>
+</body>
+</html>
+
+
+
